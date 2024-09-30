@@ -1,6 +1,6 @@
 services:
   web:
-    build: .
+    build: ./web
     ports:
       - "8001:8000"
 
@@ -8,7 +8,7 @@ services:
 
 
     volumes:
-      - .:/code
+      - ./web:/code
     depends_on:
       - db
     env_file:
